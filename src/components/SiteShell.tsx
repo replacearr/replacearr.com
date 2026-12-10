@@ -95,13 +95,17 @@ export default function SiteShell() {
           </div>
           <div>
             <div className="footer-links">
+              <Link to="/install">Install</Link>
               <Link to="/plugins">Plugins</Link>
               <a href="https://github.com/replacearr/replacearr">GitHub</a>
+              <a href="https://github.com/replacearr/replacearr/issues">Report a bug</a>
+              <a href="https://github.com/replacearr/replacearr/pulls">Contribute</a>
+              <a href="https://github.com/replacearr/replacearr/blob/main/SECURITY.md">Security</a>
               <a href="https://hub.docker.com/r/ldrrp/replacearr">Docker Hub</a>
               <a href="https://discord.gg/WUrKJuE5XB">Discord</a>
             </div>
             <p className="footer-meta" style={{ marginTop: "0.85rem" }}>
-              Experimental · PRs welcome
+              Experimental · Open source (MIT) · Bug reports &amp; PRs welcome
             </p>
           </div>
         </div>

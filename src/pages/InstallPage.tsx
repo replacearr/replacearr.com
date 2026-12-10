@@ -55,8 +55,16 @@ docker run --rm -p 9696:9696 \\
             <li>Open the UI, create the admin user, then point clients at Replacearr.</li>
           </ol>
           <p className="install-note">
-            This project is still experimental. Expect sharp edges — issues and PRs are welcome on
-            GitHub.
+            <strong>Feedback &amp; contributing:</strong> Report bugs or request enhancements via{" "}
+            <a href="https://github.com/replacearr/replacearr/issues">GitHub Issues</a>, submit
+            changes via{" "}
+            <a href="https://github.com/replacearr/replacearr/pulls">Pull Requests</a> (run{" "}
+            <code>make test</code> before opening a PR), or report security vulnerabilities
+            privately via{" "}
+            <a href="https://github.com/replacearr/replacearr/security/advisories/new">
+              GitHub Security Advisories
+            </a>
+            .
           </p>
         </div>
       </section>
